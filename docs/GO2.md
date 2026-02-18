@@ -30,7 +30,7 @@ rosdep install --from-paths . --ignore-src -r -y
 ### 3. Install Python dependencies
 
 ```bash
-pip install -r requirements.txt
+pip install -e .
 ```
 
 ### 4. Build the packages
